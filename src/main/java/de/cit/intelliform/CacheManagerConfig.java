@@ -34,7 +34,7 @@ public class CacheManagerConfig {
         final DefaultCacheManager defaultCacheManager = new DefaultCacheManager(globalConfiguration);
 
 
-        final Configuration cacheConfiguration = new ConfigurationBuilder().clustering()
+        final Configuration cacheConfiguration = new ConfigurationBuilder()
                 .clustering()
                 .cacheMode(CacheMode.REPL_SYNC)
                 .persistence()
