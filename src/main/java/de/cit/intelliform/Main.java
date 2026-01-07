@@ -41,7 +41,7 @@ public class Main {
 
         try {
             System.out.println("wait for other cluster members....");
-            Thread.sleep(6000);
+            Thread.sleep(3000);
         } catch (InterruptedException e) {
             throw new RuntimeException(e);
         }
