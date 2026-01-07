@@ -9,6 +9,7 @@
   * databasePassword
   * databaseType (e.g. mariadb)
   * driverClassName (e.g. "org.mariadb.jdbc.Driver")
+* Change your ip-address in file my-default-jgroups-tcp.xml line 3 and 17
 * Then start the two start configurations quickly one after the other.
 
 If you see messages like this:

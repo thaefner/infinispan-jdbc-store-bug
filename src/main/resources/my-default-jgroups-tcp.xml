@@ -1,7 +1,7 @@
 <config xmlns="urn:org:jgroups"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="urn:org:jgroups http://www.jgroups.org/schema/jgroups-4.2.xsd">
-    <TCP bind_addr="${jgroups.bind.address,jgroups.tcp.address:SITE_LOCAL}"
+    <TCP bind_addr="${jgroups.bind.address,jgroups.tcp.address:192.168.1.193}"
          bind_port="${jgroups.bind.port,jgroups.tcp.port:7800}"
          thread_naming_pattern="pl"
          send_buf_size="640k"
@@ -14,7 +14,7 @@
     />
 
     <TCPPING
-            initial_hosts="${TCPPING_INITIAL_HOSTS:192.168.1.193[7800],192.168.1.86[7800],192.168.1.87[7800]}"
+            initial_hosts="${TCPPING_INITIAL_HOSTS:192.168.1.193[7800]}"
             port_range="${TCPPING_PORT_RANGE:0}"
     />
 
