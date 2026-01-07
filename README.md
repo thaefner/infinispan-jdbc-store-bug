@@ -9,7 +9,7 @@
   * databasePassword
   * databaseType (e.g. mariadb)
   * driverClassName (e.g. "org.mariadb.jdbc.Driver")
-* Then they start the two start configurations quickly one after the other.
+* Then start the two start configurations quickly one after the other.
 
 If you see messages like this:
 ATTENTION: Message with id e1a27a09-4f8e-4a47-8858-c7284e21927a does not exist in the database!!!
