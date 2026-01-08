@@ -42,7 +42,7 @@ public class CacheManagerConfig {
                 .addStore(JdbcStringBasedStoreConfigurationBuilder.class)
                 .shared(true)
                 .segmented(false)
-                .transactional(true)
+                .transactional(true) // -> set to false will workaround the bug
                 .table()
                 .createOnStart(true)
                 .tableNamePrefix("if")

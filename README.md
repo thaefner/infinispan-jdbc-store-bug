@@ -15,3 +15,5 @@
 If you see messages like this:
 ATTENTION: Message with id e1a27a09-4f8e-4a47-8858-c7284e21927a does not exist in the database!!!
 in the console, the id was not written to the database.
+
+Workaround: Set transactional store to false.
