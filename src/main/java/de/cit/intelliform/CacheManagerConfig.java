@@ -52,8 +52,6 @@ public class CacheManagerConfig {
                 .dataColumnType("LONGBLOB")
                 .timestampColumnName("TIMESTAMP_COLUMN")
                 .timestampColumnType("BIGINT")
-                .addProperty("infinispan.jdbc.indexing.disabled", "true")
-
                 //.segmentColumnName("SEGMENT_COLUMN")
                 //.segmentColumnType("INT")
                 .connectionPool()
